@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at top left, #164e63, transparent 45%),
+        linear-gradient(145deg, #020617, #0f172a);
+    color: white;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 430px;
+    padding: 25px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 28px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(25px);
+    box-shadow: 0 25px 70px rgba(0,0,0,0.45);
+}
+
+.top {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.brand {
+    font-size: 45px;
+    font-weight: bold;
+    letter-spacing: 9px;
+    color: #38bdf8;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-top: 5px;
+}
+
+.display {
+    min-height: 115px;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 18px;
+    background: rgba(0,0,0,0.3);
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+}
+
+#expression {
+    color: #94a3b8;
+    font-size: 17px;
+    min-height: 25px;
+    overflow-wrap: anywhere;
+}
+
+#result {
+    font-size: 35px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.scientific {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    min-width: 0;
+    height: 65px;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    background: rgba(255,255,255,0.09);
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+button:active {
+    transform: scale(0.93);
+    background: rgba(255,255,255,0.2);
+}
+
+.scientific button {
+    height: 45px;
+    font-size: 14px;
+    color: #38bdf8;
+    border-radius: 12px;
+}
+
+.operator {
+    background: rgba(14,165,233,0.2);
+    color: #38bdf8;
+}
+
+.special {
+    background: rgba(239,68,68,0.18);
+    color: #fca5a5;
+}
+
+.equal {
+    background: linear-gradient(135deg, #0ea5e9, #2563eb);
+    font-weight: bold;
+    box-shadow: 0 5px 20px rgba(37,99,235,0.3);
+}
+
+.footer {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #64748b;
+}
+
+@media (max-width: 380px) {
+    .calculator {
+        padding: 16px;
+    }
+
+    button {
+        height: 57px;
+    }
+}
